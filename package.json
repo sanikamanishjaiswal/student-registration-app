@@ -1,0 +1,13 @@
+{
+  "name": "student-registration-app",
+  "version": "1.0.0",
+  "description": "Student Course Registration Portal built with Node.js and Express.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^5.1.0" },
+  "license": "MIT"
+}
